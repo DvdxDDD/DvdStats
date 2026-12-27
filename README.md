@@ -2,7 +2,6 @@
 
 Estadísticas, historial de partidas y overlays para League of Legends en Windows x64.
 
-**[Descargar DvdStats para Windows](https://github.com/DvdxDDD/DvdStats/releases/latest/download/DvdStats-portable.zip)** · [Solo el ejecutable](https://github.com/DvdxDDD/DvdStats/releases/latest/download/DvdStats.exe) · [Versiones](https://github.com/DvdxDDD/DvdStats/releases)
 
 ## Primer uso
 
