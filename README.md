@@ -2,6 +2,7 @@
 
 Estadísticas, historial de partidas y overlays para League of Legends en Windows x64.
 
+[Descargar la última versión para Windows](https://github.com/DvdxDDD/DvdStats/releases/latest/download/DvdStats-portable.zip)
 
 ## Primer uso
 
@@ -16,9 +17,13 @@ Estadísticas, historial de partidas y overlays para League of Legends en Window
 | Tab | Ver la diferencia de oro mientras mantienes pulsada la tecla |
 | Alt + L | Desbloquear o fijar los paneles |
 
+## Inicio con LoL
+
+Desde la versión 1.0.16 puedes activar **Abrir DvdStats al iniciar League of Legends** en Ajustes. Al iniciar sesión en Windows, DvdStats espera en la bandeja hasta que abras LoL. Si vas a mover o borrar la carpeta, desactiva primero esta opción.
+
 ## Actualizaciones automáticas
 
-Conserva el nombre **DvdStats.exe**. La aplicación consulta las versiones de GitHub al iniciar y cada cuatro horas. Cuando hay una versión nueva, comprueba su firma y se reinicia automáticamente fuera de la selección y la partida. No necesitas una cuenta de GitHub. Tus datos se conservan en la carpeta **data**.
+Conserva el nombre **DvdStats.exe**. La aplicación consulta las versiones de GitHub al iniciar y cada hora. Cuando hay una versión nueva, comprueba su firma y se reinicia automáticamente fuera de la selección y la partida. No necesitas una cuenta de GitHub. Tus datos se conservan en la carpeta **data**.
 
 Para salir por completo, haz clic derecho en el icono de la bandeja de Windows y selecciona **Salir de DvdStats**.
 
